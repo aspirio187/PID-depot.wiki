@@ -1,1 +1,0 @@
-Bienvenu sur le wiki du projet pour le cours de "Projet d'intégration de développement" à l'IPAMC d’Écaussinnes
