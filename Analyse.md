@@ -29,3 +29,10 @@ Le schéma de base de donnée initialement prévu, réalisé sur [SqlDBM](https:
 ## Schéma final
 
 Actuellement vide
+
+## Structure
+
+Le programme sera séparé en deux projet simultanés :
+
+1. ASP .NET Web Application
+2. ASP .NET Web API
